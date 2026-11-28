@@ -8,7 +8,7 @@ test.beforeEach(async ({loginPage}) => {
     await loginPage.open();
 await loginPage.login(data.users.validuser.username,data.users.validuser.password);
   });
-test('TC03 - Swag Labs logo and six products are displayed', async ({ inventoryPage }) => {
+test('TC03 - Swag Labs logo and six products are displayed @smoke', async ({ inventoryPage }) => {
     await expect(inventoryPage.logo).toHaveText('Swag Labs');
     await expect(inventoryPage.productNames).toHaveCount(6);
   });

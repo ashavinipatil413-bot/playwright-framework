@@ -2,7 +2,7 @@ import {test, expect} from '../Fixtures/baseTest';
 
 import data from '../test-data/testdata.json';
 
-test ('Login Test',async({loginPage,page})=>{
+test ('Login Test @smoke',async({loginPage,page})=>{
 
 
 

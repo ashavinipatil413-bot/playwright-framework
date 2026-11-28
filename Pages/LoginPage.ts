@@ -7,7 +7,7 @@ export class LoginPage{
     readonly password :Locator;
     readonly loginButton : Locator;
 
-constructor (page: page){
+constructor (page: Page){
 
 this.page=page
 this. username=page.locator('#user-name');

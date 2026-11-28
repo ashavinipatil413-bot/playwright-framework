@@ -1,0 +1,12 @@
+{
+  "users": {
+    "validuser": { "username": "standard_user", "password": "secret_sauce" },
+    "lockeduser": { "username": "locked_out_user", "password": "secret_sauce" }
+  },
+  "products": {
+    "backpack": "Sauce Labs Backpack",
+    "bikeLight": "Sauce Labs Bike Light"
+  }
+}
+
+

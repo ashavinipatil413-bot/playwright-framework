@@ -1,9 +1,12 @@
 (
-echo target/
-echo .classpath
-echo .project
-echo .settings/
-echo bin/
-echo test-output/
+echo node_modules/
+echo playwright-report/
+echo test-results/
+echo blob-report/
+echo playwright/.cache/
+echo .env
+echo .env.*
+echo !.env.example
 echo *.log
+echo .DS_Store
 ) > .gitignore

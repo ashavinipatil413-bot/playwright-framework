@@ -1,4 +1,15 @@
 import { defineConfig, devices } from '@playwright/test';
+import dotenv from 'dotenv';
+import path from 'path';
+
+const envName = process.env.ENV || 'qa';
+const envPath = path.resolve(__dirname, `.env.${envName}`);
+const result = dotenv.config({ path: envPath });
+
+console.log(`Running against environment: [${envName}]`);
+console.log(`Looking for: ${envPath}`);
+console.log(result.error ? `NOT LOADED: ${result.error.message}` : 'Env file loaded');
+
 
 export default defineConfig({
   testDir: './tests',
@@ -9,7 +20,7 @@ export default defineConfig({
   reporter: 'html',
 
   use: {
-    baseURL: 'https://www.saucedemo.com',
+    baseURL: process.env.BASE_URL,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     trace: 'on-first-retry',
